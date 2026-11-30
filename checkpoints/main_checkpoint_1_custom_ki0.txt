@@ -1,0 +1,7 @@
+CHECKPOINT 1 - 2026-11-29
+Balances well. Custom WHEELY values, standing ki = 0.
+Legs: left stand 65 / crouch 90, right stand 115 / crouch 90
+Standing: target 1.05, kp 38, ki 0, kd 0.42
+Crouching: stock (target 2.35, kp 34, ki 0, kd 0.40)
+Features: modes 1-4, ESC to menu, ] / [ stand height, live tuning keys, WiFi page with tuning + height
+Not yet: encoders, speed loop
